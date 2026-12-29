@@ -5,7 +5,6 @@
 	<groupId>com.selenium</groupId>
 	<artifactId>com.July2026_9AM_seleniumBatch</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-
 	
 	<build>
 		<plugins>
